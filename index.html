@@ -1,32 +1,32 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+        </script>
+        <script type="text/javascript">
+            (function(){
+                emailjs.init({
+                    publicKey: "6hTBI-6Ajijd88Yir",
+                });
+            })();
+        </script>
         <title>Boyfreind greivance submission fourm</title>
         <link rel="Stylesheet" href="styleNEW.css">
         <script defer src="script.js"></script>
-
-        <script type="text/javascript"
-            src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
-        </script>
-        <script type="text/javascript">
-        (function(){
-            emailjs.init({
-                publicKey: "6hTBI-6Ajijd88Yir",
-            });
-        })();
-        </script>
     </head>
     <body>
         <div id="Header">
             <img src="MY LOGO.png"><br><br><br>
         </div>
+        <p>FOLLOW ME ON INSTAGRAM! @intrestingsoftwareincorporated</p>
         <div id="Home">
-            <marquee><i>Has your boyfreind been acting a little too naughty latley? Has he been misbehaving more than allocated?</i></marquee>
+            <marquee><i>Has your boyfriend been acting a little too naughty lately? Has he been misbehaving more than allocated?</i></marquee>
             <h1>Welcome to the BGSF</h1>
             <img src="Kitty.jpg"><br><br>
             <i>The mecca for all annoyed girlfriends.</i>
-            <p>Want to file a formal complaint to your boyfreind?</p>
-            <button onclick="showHide('Form','Home')">New form!</button>
+            <p>Want to file a formal complaint to your boyfriend?</p>
+            <button onclick="startForm()">New form!</button>
         </div>
         <div id="Form">
             <form id="realForm">
@@ -60,8 +60,23 @@
                 <i>If there is nothing he can do, leave blank.</i><br>
                 <input  class="input" type="text" id="forgive" name="Forgive"><br><br>
 
-                <input type="submit" value="Submit" onclick="submitForm()">
+                <!-- <input type="submit" value="Submit" onclick="submitForm()"> -->
             </form>
+            <button onclick="submitForm()">Submit</button>
+        </div>
+
+        <audio id="Music" src="BgMusic.mp3"></audio>
+        <div id="Submitted">
+            <p>Your form has been submitted!</p>
+            <img src="HappyCat.png"><br><br>
+            <i>Let's hope he starts behaving now.</i><br><br>
+            <button onclick="showHide('Home','Submitted')">Home</button>
+        </div>
+
+        <div id="About">
+            <br><br>
+            <i>About your data:</i>
+            <p>Your data isnt stored in any kind of database so dont worry guys - wb</p>
         </div>
     </body>
 </html>

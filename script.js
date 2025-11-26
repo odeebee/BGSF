@@ -1,14 +1,20 @@
 
 
-
 function setup(){
     showHide("Home","Form")
+    showHide("Home","Submitted")
 }
 function showHide(show,hide){
     document.getElementById(hide).style.display = "none"
     document.getElementById(show).style.display = "inline"
 }
 setup()
+
+function startForm(){
+    showHide('Form','Home')
+    var music = document.getElementById("Music")
+    music.play()
+}
 
 function submitForm(){
 
@@ -131,20 +137,35 @@ function submitForm(){
     else{
         forigvenessLine = "She has chosen to forgive you on the conditions: "  + rawData[8]
     }
-    console.log("NIGGA")
-    window.alert(openingLine+openingParagraph+heading1+dateLine+crimeLine+severityLine+angerLine+forigvenessLine)
+    window.alert(openingLine+
+                openingParagraph+
+                heading1+
+                dateLine+
+                crimeLine+
+                severityLine+
+                angerLine+
+                forigvenessLine)
     
-    emailjs.init("6hTBI-6Ajijd88Yir")
-
     var params = {
-        name: "Will",
-        email: "williambargery52@gmail.com",
-        message: "HEllo there!"
+        email : rawData[3],
+        openingLine : openingLine,
+        openingParagraph : openingParagraph,
+        heading1 : heading1,
+        dateLine : dateLine,
+        crimeLine : crimeLine,
+        severityLine : severityLine,
+        angerLine : angerLine,
+        forigvenessLine : forigvenessLine
+
     }
 
-    var serviceID = "service_hrz0xac"
-    var templateID = "template_bdt0z09"
+    emailjs.send("service_1d309s8","template_ks3upb6",params);
 
-    emailjs.send(serviceID,templateID,params).then(window.alert("Sent"))
+    for(var i = 0; i < data.length; i++){
+        data[i].value = "";
+    }
+
+    //showHide("Submitted","Form")
+    
 
 }
