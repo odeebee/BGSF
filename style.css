@@ -1,0 +1,82 @@
+/* Y2K Pink Girly Aesthetic CSS */
+
+
+body {
+background: linear-gradient(135deg, #ffb6e6, #ffc8f6, #ffe6fa);
+font-family: "Comic Sans MS", "Trebuchet MS", sans-serif;
+color: #ff4fa3;
+text-align: center;
+margin: 0;
+padding: 0;
+}
+
+#Header img {
+width: 200px;
+margin-top: 20px;
+filter: drop-shadow(0 0 10px #ff80d4);
+}
+
+
+#Home, #Form {
+display: none;
+padding: 20px;
+animation: fadeIn 0.8s ease-in-out;
+}
+
+
+#Home {
+display: block;
+}
+
+
+marquee {
+font-size: 18px;
+color: #ff1f9b;
+background: #ffe0f5;
+padding: 5px 0;
+border-top: 2px solid #ff99d9;
+border-bottom: 2px solid #ff99d9;
+box-shadow: inset 0 0 10px #ffaadd;
+}
+
+
+h1 {
+font-size: 40px;
+text-shadow: 2px 2px 5px #ff8fd8;
+margin-bottom: 10px;
+}
+
+
+i {
+color: #ff2fb2;
+}
+
+
+button {
+background: #ff8ad4;
+color: white;
+padding: 12px 22px;
+border: none;
+font-size: 18px;
+border-radius: 25px;
+cursor: pointer;
+box-shadow: 0 0 10px #ff6ac3;
+transition: transform 0.2s;
+}
+
+
+button:hover {
+transform: scale(1.08);
+box-shadow: 0 0 15px #ff4cb7;
+}
+
+
+#Form form {
+background: #ffd6ef;
+width: 70%;
+margin: auto;
+padding: 25px;
+border-radius: 30px;
+box-shadow: 0 0 20px #ff9bdc;
+border: 3px dashed #ff5ec7;
+}

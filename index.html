@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Boyfreind greivance submission fourm</title>
+        <link rel="Stylesheet" href="styleNEW.css">
+        <script defer src="script.js"></script>
+
+        <script type="text/javascript"
+            src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+        </script>
+        <script type="text/javascript">
+        (function(){
+            emailjs.init({
+                publicKey: "6hTBI-6Ajijd88Yir",
+            });
+        })();
+        </script>
+    </head>
+    <body>
+        <div id="Header">
+            <img src="MY LOGO.png"><br><br><br>
+        </div>
+        <div id="Home">
+            <marquee><i>Has your boyfreind been acting a little too naughty latley? Has he been misbehaving more than allocated?</i></marquee>
+            <h1>Welcome to the BGSF</h1>
+            <img src="Kitty.jpg"><br><br>
+            <i>The mecca for all annoyed girlfriends.</i>
+            <p>Want to file a formal complaint to your boyfreind?</p>
+            <button onclick="showHide('Form','Home')">New form!</button>
+        </div>
+        <div id="Form">
+            <form id="realForm">
+                <label for="fname">Boyfreind's name:</label><br>
+                <input class="input" type="text" id="fname" name="First Name"><br><br>
+
+                <label for="lname">Your name:</label><br>
+                <input class="input"  type="text" id="lname" name="Last Name"><br><br>
+
+                <label for="email">Your email:</label><br>
+                <input  class="input" type="email" id="email" name="Email"><br><br>
+
+                <label for="bemail">Your boyfreind's email:</label><br>
+                <input  class="input" type="email" id="bemail" name="Boyfreind Email"><br><br>
+
+                <label for="wrongdoings">What did he do wrong?</label><br>
+                <i> Seperate each wrong-doing with a comma.</i><br>
+                <input  class="input" type="text" id="wrongdoings" name="Wrong Doings"><br><br>
+
+                <label for="date">When did he commit these acts?</label><br>
+                <input  class="input" type="date" id="date" name="Date"><br><br>
+
+                <label for="severity">How severe was his offence?</label><br>
+                <i>If he will go unpunished, please select 0.</i><br>
+                <input  class="input" type="range" id="severity" name="Severity"><br><br>
+
+                <label for="anger">How angry are you?</label><br>
+                <input  class="input" type="range" id="anger" name="Anger"><br><br>
+
+                <label for="forgive">What can he do to fix it?</label><br>
+                <i>If there is nothing he can do, leave blank.</i><br>
+                <input  class="input" type="text" id="forgive" name="Forgive"><br><br>
+
+                <input type="submit" value="Submit" onclick="submitForm()">
+            </form>
+        </div>
+    </body>
+</html>

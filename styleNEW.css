@@ -1,0 +1,173 @@
+/* Y2K Pink Girlie Aesthetic CSS */
+body {
+    font-family: "Comic Sans MS", cursive;
+    color: #ff4fa3;
+    text-align: center;
+    border: 10px solid #ff9ad6;
+    border-radius: 20px;
+    padding: 20px;
+    cursor: url('https://cur.cursors-4u.net/cursors/cur-2/cur116.cur'), auto;
+    animation: sparkleBorder 2s infinite alternate;
+}
+
+#Header img {
+    width: 120px;
+    height: auto;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    border: 4px solid #ff82d6;
+    border-radius: 12px;
+    box-shadow: 0 0 12px #ff9ae8;
+}
+
+h1 {
+    font-size: 40px;
+    text-shadow: 0 0 10px #ff7ccd;
+}
+
+marquee {
+    font-size: 18px;
+    color: #ff7fcb;
+}
+
+button {
+    background: #ffb3e6;
+    padding: 10px 20px;
+    border: 2px solid #ff64c8;
+    border-radius: 15px;
+    box-shadow: 0 0 10px #ff5ac9;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #ffc6ef;
+}
+
+#Home img, #Form img {
+    border: 5px dotted #ff8ad9;
+    border-radius: 15px;
+}
+
+i {
+    color: #ff6dc9;
+}
+
+/* Cute floating hearts */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.3;
+    pointer-events: none;
+}
+@keyframes sparkleBorder {
+    0% { box-shadow: 0 0 5px #ff8ad9; }
+    100% { box-shadow: 0 0 20px #ff4fa3; }
+}
+/* Extra Cute Add‑Ons */
+
+/* Floating sparkly stickers */
+.sticker {
+    position: fixed;
+    width: 80px;
+    animation: floaty 6s infinite ease-in-out;
+    pointer-events: none;
+    opacity: 0.9;
+}
+
+.sticker:nth-child(1) {
+    top: 10%;
+    left: 5%;
+    animation-delay: 0s;
+}
+
+.sticker:nth-child(2) {
+    top: 40%;
+    right: 5%;
+    animation-delay: 2s;
+}
+
+.sticker:nth-child(3) {
+    bottom: 10%;
+    left: 50%;
+    animation-delay: 4s;
+}
+
+@keyframes floaty {
+    0% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(10deg); }
+    100% { transform: translateY(0) rotate(0deg); }
+}
+
+/* Glitter border animation for all images */
+img {
+    box-shadow: 0 0 10px #ff9be2, 0 0 20px #ff6fca;
+    animation: glitterGlow 1.8s infinite alternate;
+}
+
+@keyframes glitterGlow {
+    0% { box-shadow: 0 0 8px #ff9be2; }
+    100% { box-shadow: 0 0 20px #ff42b8; }
+}
+
+/* Animated glitter button */
+button {
+    background-image: url('https://media.tenor.com/_LASxevBr_EAAAAi/sparkle-glitter.gif');
+    background-size: cover;
+    animation: buttonShine 2s infinite linear;
+}
+
+@keyframes buttonShine {
+    0% { filter: brightness(1); }
+    100% { filter: brightness(1.4); }
+}
+
+/* Cute animated cursor trail */
+
+.cursor-trail {
+    position: fixed;
+    width: 25px;
+    height: 25px;
+    background: var(--cursor-heart) center/contain no-repeat;
+    pointer-events: none;
+    animation: trailFade 1s forwards;
+}
+
+@keyframes trailFade {
+    0% { opacity: 1; transform: scale(1); }
+    100% { opacity: 0; transform: scale(0.4); }
+}
+
+
+/* Cursor Follow Effect (CSS Part) */
+.cursor-follow {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+    animation: followFade 0.8s linear forwards;
+}
+
+@keyframes followFade {
+    0% { opacity: 1; transform: scale(1); }
+    100% { opacity: 0; transform: scale(0.5); }
+}
+
+/* Button Sound Effect Helper Class */
+button.sound-click {
+    position: relative;
+}
+
+/* Visual sparkle on click */
+button.sound-click:active {
+    filter: brightness(1.4);
+    transform: scale(0.97);
+    box-shadow: 0 0 15px #ff6fcf;
+}
